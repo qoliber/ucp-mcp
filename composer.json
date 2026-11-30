@@ -38,7 +38,7 @@
         "psr/http-server-handler": "^1.0",
         "psr/http-server-middleware": "^1.0",
         "psr/log": "^1.1 || ^2.0 || ^3.0",
-        "qoliber/ucp": "^1.1"
+        "qoliber/ucp": "^1.0"
     },
     "autoload": {
         "files": [

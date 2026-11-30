@@ -2,7 +2,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE.md) [![Packagist](https://img.shields.io/packagist/v/qoliber/ucp-mcp.svg)](https://packagist.org/packages/qoliber/ucp-mcp)
 
-`qoliber/ucp-mcp` adds a remote MCP transport to the Qoliber UCP catalog. It requires `qoliber/ucp` 1.1 or later and PHP 8.2 or later. It uses the official MCP PHP SDK and shares the REST catalog's store scope, public product visibility, guest pricing, pagination, and request limits.
+`qoliber/ucp-mcp` adds a remote MCP transport to the Qoliber UCP catalog. It requires `qoliber/ucp` 1.0 or later and PHP 8.2 or later. It uses the official MCP PHP SDK and shares the REST catalog's store scope, public product visibility, guest pricing, pagination, and request limits.
 
 Install the package alongside `qoliber/ucp`, enable `Qoliber_UcpMcp`, and run the standard Magento setup upgrade, DI compilation, and cache clean. Under **Stores → Configuration → Qoliber → UCP Catalog**, enable both the catalog and **Enable Catalog MCP Transport** for the intended HTTPS store view. Both settings default to disabled. The UCP profile lists the MCP transport alongside REST when MCP is enabled.
 
