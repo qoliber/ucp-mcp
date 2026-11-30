@@ -4,6 +4,8 @@
 
 `qoliber/ucp-mcp` adds a remote MCP transport to the Qoliber UCP catalog. It requires `qoliber/ucp` 1.0 or later and PHP 8.2 or later. It uses the official MCP PHP SDK and shares the REST catalog's store scope, public product visibility, guest pricing, pagination, and request limits.
 
+It needs `mcp/sdk` 0.10. Mage-OS 4.0's project template ships Bricklayer (`inchoo/magento-bricklayer`), which accepts only SDK 0.3 or 1.x, so Composer refuses with `inchoo/magento-bricklayer 1.18.0 requires mcp/sdk ^0.3 || ^1.0` / `qoliber/ucp-mcp 1.0.0 requires mcp/sdk ^0.10`. Remove it first with `composer remove --dev inchoo/magento-bricklayer`.
+
 Install the package alongside `qoliber/ucp`, enable `Qoliber_UcpMcp`, and run the standard Magento setup upgrade, DI compilation, and cache clean. Under **Stores → Configuration → Qoliber → UCP Catalog**, enable both the catalog and **Enable Catalog MCP Transport** for the intended HTTPS store view. Both settings default to disabled. The UCP profile lists the MCP transport alongside REST when MCP is enabled.
 
 | Route | Purpose |
