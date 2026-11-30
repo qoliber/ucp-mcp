@@ -1,5 +1,10 @@
 # Changelog
 
+## [1.0.1] - 2026-11-30
+
+### Fixed
+- `composer.json` limits PHP to 8.2, 8.3, 8.4 and 8.5, the range the MCP SDK and the tests cover, instead of every future 8.x
+
 ## [1.0.0] - 2026-11-30
 
 The first open-source release, under the MIT licence.
