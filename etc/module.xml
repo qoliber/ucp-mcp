@@ -1,0 +1,9 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:framework:Module/etc/module.xsd">
+    <module name="Qoliber_UcpMcp">
+        <sequence>
+            <module name="Qoliber_Ucp"/>
+        </sequence>
+    </module>
+</config>

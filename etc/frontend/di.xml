@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:framework:ObjectManager/etc/config.xsd">
+    <type name="Magento\Framework\App\RouterList">
+        <arguments>
+            <argument name="routerList" xsi:type="array">
+                <item name="qoliber_ucp_mcp" xsi:type="array">
+                    <item name="class" xsi:type="string">Qoliber\UcpMcp\Controller\Router</item>
+                    <item name="sortOrder" xsi:type="string">16</item>
+                </item>
+            </argument>
+        </arguments>
+    </type>
+    <type name="Magento\Framework\Session\SessionStartChecker">
+        <plugin name="qoliber_ucp_mcp_stateless" type="Qoliber\UcpMcp\Plugin\StatelessSession"/>
+    </type>
+    <type name="Qoliber\Ucp\Model\Protocol">
+        <plugin name="qoliber_ucp_mcp_profile" type="Qoliber\UcpMcp\Plugin\AddMcpTransport"/>
+    </type>
+</config>
